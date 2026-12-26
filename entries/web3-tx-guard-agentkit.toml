@@ -1,0 +1,6 @@
+name = "Web3 Tx Guard AgentKit"
+kind = "sdk"
+protocol = "x402"
+url = "https://github.com/2848823170/web3-tx-guard-agentkit"
+docs_url = "https://2848823170.github.io/web3-tx-guard-agentkit/"
+blurb = "Pre-sign transaction firewall and x402 Base USDC client SDK for Coinbase AgentKit, ElizaOS, GOAT SDK and viem."

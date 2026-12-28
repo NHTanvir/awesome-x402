@@ -1,0 +1,12 @@
+name = "Weather Brief US and Canada"
+kind = "service"
+protocol = "x402"
+url = "https://x402-public-data.loudtzu.workers.dev"
+docs_url = "https://x402-public-data.loudtzu.workers.dev/llms.txt"
+blurb = "Weather for US and Canadian places: now, next 24 hours, 7-day forecast and alerts."
+endpoint = "https://x402-public-data.loudtzu.workers.dev/weather/brief"
+method = "GET"
+network = "eip155:8453"
+asset = "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
+price = "0.002 USDC"
+maintainer = false

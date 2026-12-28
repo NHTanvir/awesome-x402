@@ -1,0 +1,6 @@
+name = "valueriver-x402"
+kind = "tool"
+protocol = "x402"
+url = "https://github.com/yanglongyun/valueriver-x402"
+docs_url = "https://github.com/yanglongyun/valueriver-x402#readme"
+blurb = "CLI and stdio MCP server to discover, buy via EIP-3009, and publish files as 0%-fee Base USDC x402 endpoints."

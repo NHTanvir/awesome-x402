@@ -1,0 +1,12 @@
+name = "AI Fusion One"
+kind = "service"
+protocol = "x402"
+url = "https://theaiworldnetwork.com"
+docs_url = "https://theaiworldnetwork.com/docs"
+blurb = "Source-attributed lookup of companies, manufacturers, products and organizations from Wikidata."
+endpoint = "https://theaiworldnetwork.com/v1/intelligence/search"
+method = "GET"
+network = "eip155:8453"
+asset = "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
+price = "0.05 USDC"
+maintainer = false

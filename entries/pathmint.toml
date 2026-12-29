@@ -1,0 +1,12 @@
+name = "Pathmint"
+kind = "service"
+protocol = "x402"
+url = "https://pathmint.edge.report"
+docs_url = "https://pathmint.edge.report/llms.txt"
+blurb = "Checks an x402 resource URL before an agent pays it and reports whether it is live or a ghost listing."
+endpoint = "https://pathmint.edge.report/v1/ping?url=https://signals.edge.report/v1/gas"
+method = "GET"
+network = "eip155:8453"
+asset = "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
+price = "0.01 USDC"
+maintainer = false

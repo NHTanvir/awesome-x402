@@ -1,0 +1,12 @@
+name = "Edge Signals"
+kind = "service"
+protocol = "x402"
+url = "https://signals.edge.report"
+docs_url = "https://signals.edge.report/llms.txt"
+blurb = "Graded ERC-20 due diligence for agents: letter grade, SAFE/CAUTION/AVOID band, score and reasons."
+endpoint = "https://signals.edge.report/v1/token-verdict?token=0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913&chain=base"
+method = "GET"
+network = "eip155:8453"
+asset = "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
+price = "0.01 USDC"
+maintainer = false

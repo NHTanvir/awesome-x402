@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-28",
-  "count": 43,
+  "count": 54,
   "entries": [
     {
       "slug": "a2a-x402-extension",
@@ -12,6 +12,24 @@
       "blurb": "Adds x402 payments to the Agent2Agent protocol, with a specification and a Python library.",
       "maintainer": false,
       "health": "ok",
+      "checked": "2026-12-28"
+    },
+    {
+      "slug": "agent-skill-scan",
+      "name": "Agent Skill Scan",
+      "kind": "service",
+      "protocol": "x402",
+      "url": "https://stackintercept.com",
+      "docs_url": "https://stackintercept.com/openapi.json",
+      "blurb": "Scans agent instruction files (SKILL.md, AGENTS.md, CLAUDE.md) for prompt-injection, remote-exec and hidden-Unicode patterns.",
+      "endpoint": "https://stackintercept.com/v1/scan",
+      "method": "POST",
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "price": "0.01 USDC",
+      "facilitator": "https://facilitator.payai.network",
+      "maintainer": false,
+      "health": "unchecked",
       "checked": "2026-12-28"
     },
     {
@@ -32,6 +50,23 @@
       "scheme": "exact",
       "live_price": "2 USDC",
       "health": "ok",
+      "checked": "2026-12-28"
+    },
+    {
+      "slug": "ai-fusion-one",
+      "name": "AI Fusion One",
+      "kind": "service",
+      "protocol": "x402",
+      "url": "https://theaiworldnetwork.com",
+      "docs_url": "https://theaiworldnetwork.com/docs",
+      "blurb": "Source-attributed lookup of companies, manufacturers, products and organizations from Wikidata.",
+      "endpoint": "https://theaiworldnetwork.com/v1/intelligence/search",
+      "method": "GET",
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "price": "0.05 USDC",
+      "maintainer": false,
+      "health": "unchecked",
       "checked": "2026-12-28"
     },
     {
@@ -115,6 +150,23 @@
       "checked": "2026-12-28"
     },
     {
+      "slug": "bnm-data-shop",
+      "name": "BNM Data Shop",
+      "kind": "service",
+      "protocol": "x402",
+      "url": "https://ticks.bnm.farm",
+      "docs_url": "https://ticks.bnm.farm/llms.txt",
+      "blurb": "Official USDA farm market prices (cattle, hay, grain) and other agency records as JSON, paid per request.",
+      "endpoint": "https://ticks.bnm.farm/ticks",
+      "method": "GET",
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "price": "0.05 USDC",
+      "maintainer": false,
+      "health": "unchecked",
+      "checked": "2026-12-28"
+    },
+    {
       "slug": "builtwith",
       "name": "BuiltWith",
       "kind": "service",
@@ -132,6 +184,42 @@
       "scheme": "exact",
       "live_price": "0.0495 USDC",
       "health": "ok",
+      "checked": "2026-12-28"
+    },
+    {
+      "slug": "checksmith-safecheck",
+      "name": "Checksmith SafeCheck",
+      "kind": "service",
+      "protocol": "x402",
+      "url": "https://safecheck.checksmith.dev",
+      "docs_url": "https://safecheck.checksmith.dev/llms.txt",
+      "blurb": "Deterministic Base transaction pre-flight auditor, Safe CREATE2 parity verifier, and EIP-7702 inspector.",
+      "endpoint": "https://safecheck.checksmith.dev/v1/preflight",
+      "method": "POST",
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "price": "0.01 USDC",
+      "facilitator": "https://api.cdp.coinbase.com/platform/v2/x402",
+      "maintainer": false,
+      "health": "unchecked",
+      "checked": "2026-12-28"
+    },
+    {
+      "slug": "checksmith-verifysmith",
+      "name": "Checksmith VerifySmith",
+      "kind": "service",
+      "protocol": "x402",
+      "url": "https://verifysmith.checksmith.dev",
+      "docs_url": "https://verifysmith.checksmith.dev/llms.txt",
+      "blurb": "Email deliverability, disposable detection, IANA RDAP age, SPF/DMARC/DKIM audits, and 10-item batch checks.",
+      "endpoint": "https://verifysmith.checksmith.dev/v1/verify/email",
+      "method": "POST",
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "price": "0.01 USDC",
+      "facilitator": "https://api.cdp.coinbase.com/platform/v2/x402",
+      "maintainer": false,
+      "health": "unchecked",
       "checked": "2026-12-28"
     },
     {
@@ -215,6 +303,24 @@
         "solana:EtWTRABZaYq6iMfeYKouRu166VU2xqa1"
       ],
       "health": "ok",
+      "checked": "2026-12-28"
+    },
+    {
+      "slug": "mirai-agent-checks",
+      "name": "Mirai Agent Checks",
+      "kind": "service",
+      "protocol": "x402",
+      "url": "https://api.mymirai.online",
+      "docs_url": "https://api.mymirai.online/llms.txt",
+      "blurb": "Pay-per-call checks for AI agents: prompt injection, JSON repair, dependency CVEs, phishing URLs, OFAC addresses.",
+      "endpoint": "https://api.mymirai.online/v1/text/guard",
+      "method": "POST",
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "price": "0.0019 USDC",
+      "facilitator": "https://facilitator.payai.network",
+      "maintainer": false,
+      "health": "unchecked",
       "checked": "2026-12-28"
     },
     {
@@ -361,6 +467,23 @@
       "checked": "2026-12-28"
     },
     {
+      "slug": "pathmint",
+      "name": "Pathmint",
+      "kind": "service",
+      "protocol": "x402",
+      "url": "https://pathmint.edge.report",
+      "docs_url": "https://pathmint.edge.report/llms.txt",
+      "blurb": "Checks an x402 resource URL before an agent pays it and reports whether it is live or a ghost listing.",
+      "endpoint": "https://pathmint.edge.report/v1/ping?url=https://signals.edge.report/v1/gas",
+      "method": "GET",
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "price": "0.01 USDC",
+      "maintainer": false,
+      "health": "unchecked",
+      "checked": "2026-12-28"
+    },
+    {
       "slug": "pay",
       "name": "Pay",
       "kind": "tool",
@@ -438,6 +561,23 @@
         "eip155:137"
       ],
       "health": "ok",
+      "checked": "2026-12-28"
+    },
+    {
+      "slug": "porchlight-bots",
+      "name": "Porchlight Bots",
+      "kind": "service",
+      "protocol": "x402",
+      "url": "https://porchlightbots.com",
+      "docs_url": "https://porchlightbots.com/x402/pricing",
+      "blurb": "212 public-data datasets and verdicts: verify a business or contractor license, pay per confirmed row, receipt with source and date.",
+      "endpoint": "https://porchlightbots.com/x402/verify_contractor_license?name=Test%20Electric&state=TX",
+      "method": "GET",
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "price": "0.02 USDC",
+      "maintainer": false,
+      "health": "unchecked",
       "checked": "2026-12-28"
     },
     {
@@ -611,6 +751,24 @@
       "checked": "2026-12-28"
     },
     {
+      "slug": "sunlitverify",
+      "name": "SunlitVerify",
+      "kind": "service",
+      "protocol": "x402",
+      "url": "https://sunlitverify.com",
+      "docs_url": "https://sunlitverify.com/llms.txt",
+      "blurb": "Evidence-native fact verification for AI agents: live official-source checks, pay-per-call, no API keys.",
+      "endpoint": "https://sunlitverify.com/v1/verify_general_fact",
+      "method": "POST",
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "price": "0.02 USDC",
+      "facilitator": "https://facilitator.payai.network",
+      "maintainer": false,
+      "health": "unchecked",
+      "checked": "2026-12-28"
+    },
+    {
       "slug": "telnyx-text-to-speech",
       "name": "Telnyx Text to Speech",
       "kind": "service",
@@ -664,6 +822,23 @@
       "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
       "price": "0.05 USDC",
       "facilitator": "https://facilitator.payai.network",
+      "maintainer": false,
+      "health": "unchecked",
+      "checked": "2026-12-28"
+    },
+    {
+      "slug": "uae-fineshield",
+      "name": "UAE FineShield",
+      "kind": "service",
+      "protocol": "x402",
+      "url": "https://fineshield.bizhacksdaily.com",
+      "docs_url": "https://fineshield.bizhacksdaily.com/llms.txt",
+      "blurb": "UAE e-invoicing readiness report for SMEs: ASP deadline, go-live date and published penalty exposure.",
+      "endpoint": "https://fineshield.bizhacksdaily.com/api/x402/readiness-report",
+      "method": "POST",
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "price": "0.05 USDC",
       "maintainer": false,
       "health": "unchecked",
       "checked": "2026-12-28"
@@ -756,6 +931,23 @@
         "xrpl:1"
       ],
       "health": "ok",
+      "checked": "2026-12-28"
+    },
+    {
+      "slug": "xrpc",
+      "name": "XRPC",
+      "kind": "service",
+      "protocol": "x402",
+      "url": "https://xrpc.sh",
+      "docs_url": "https://xrpc.sh/skill.md",
+      "blurb": "Zero-KYC multi-chain RPC, indexed explorers, and 24-tool MCP server. One payment buys prepaid credits (100k+).",
+      "endpoint": "https://xrpc.sh/pay/x402/verify",
+      "method": "POST",
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "price": "0.25 USDC",
+      "maintainer": false,
+      "health": "unchecked",
       "checked": "2026-12-28"
     },
     {

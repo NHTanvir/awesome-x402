@@ -14,7 +14,7 @@ With x402, a program pays for a single API request over HTTP. The server answers
 
 `README.md`, `entries.json` and `docs/` are generated after the merge: do not edit them. No tokens, presales, airdrops or investment offers. Review within 48 hours. No fork? Use the "Add an x402 entry" issue form.
 
-**43 entries**. On 2026-12-28, 26 of 28 paid APIs answered an unpaid call with a valid 402.
+**54 entries**. On 2026-12-28, 26 of 39 paid APIs answered an unpaid call with a valid 402.
 
 ## Contents
 
@@ -30,21 +30,29 @@ With x402, a program pays for a single API request over HTTP. The server answers
 
 The last check called each endpoint once without paying. The price is for that call; its query string is in `entries.json`. A state in bold marks an endpoint that failed.
 
+- [Agent Skill Scan](https://stackintercept.com) - Scans agent instruction files (SKILL.md, AGENTS.md, CLAUDE.md) for prompt-injection, remote-exec and hidden-Unicode patterns. [Docs](https://stackintercept.com/openapi.json), `POST https://stackintercept.com/v1/scan`, 0.01 USDC on Base.
 - [AgentMail](https://www.agentmail.to) - Email inboxes for agents. The call shown creates an address that can send and receive. [Docs](https://docs.agentmail.to/integrations/x402), `POST https://x402.api.agentmail.to/v0/inboxes`, 2 USDC on Base.
+- [AI Fusion One](https://theaiworldnetwork.com) - Source-attributed lookup of companies, manufacturers, products and organizations from Wikidata. [Docs](https://theaiworldnetwork.com/docs), `GET https://theaiworldnetwork.com/v1/intelligence/search`, 0.05 USDC on Base.
 - [Alchemy RPC](https://www.alchemy.com) - JSON-RPC node access without an account. The call shown goes to Base. [Docs](https://www.alchemy.com/docs/x402-payments), `POST https://x402.alchemy.com/base-mainnet/v2`, 0.001 USDC on Base.
 - [Apify](https://apify.com) - Runs web scrapers and other automation tools. One payment buys a prepaid API token. [Docs](https://docs.apify.com/integrations/x402), `GET https://agi.apify.com/protocols/x402/prepaid-tokens`, 1 USDC on Base.
 - [BlockRun](https://blockrun.ai) - Chat, image, video, music and speech models behind one API. [Docs](https://blockrun.ai/docs), `POST https://blockrun.ai/api/v1/chat/completions`, 0.002 USDC on Base.
 - [Blockscout](https://www.blockscout.com) - Block explorer data for many chains: addresses, transactions, tokens and network statistics. [Docs](https://docs.blockscout.com/devs/x402-payments), `GET https://api.blockscout.com/1/api/v2/stats`, 0.002 USDC on Base.
+- [BNM Data Shop](https://ticks.bnm.farm) - Official USDA farm market prices (cattle, hay, grain) and other agency records as JSON, paid per request. [Docs](https://ticks.bnm.farm/llms.txt), `GET https://ticks.bnm.farm/ticks`, 0.05 USDC on Base.
 - [BuiltWith](https://builtwith.com) - Lists the technologies that a website uses, one domain per call. [Docs](https://api.builtwith.com/), `GET https://api.builtwith.com/agent/domain`, 0.0495 USDC on Base.
+- [Checksmith SafeCheck](https://safecheck.checksmith.dev) - Deterministic Base transaction pre-flight auditor, Safe CREATE2 parity verifier, and EIP-7702 inspector. [Docs](https://safecheck.checksmith.dev/llms.txt), `POST https://safecheck.checksmith.dev/v1/preflight`, 0.01 USDC on Base.
+- [Checksmith VerifySmith](https://verifysmith.checksmith.dev) - Email deliverability, disposable detection, IANA RDAP age, SPF/DMARC/DKIM audits, and 10-item batch checks. [Docs](https://verifysmith.checksmith.dev/llms.txt), `POST https://verifysmith.checksmith.dev/v1/verify/email`, 0.01 USDC on Base.
 - [Clayton Cybersecurity](https://claytoncyber.com) - Deterministic security triage, passive OSINT, cryptographic notarization, and compliance APIs for AI agents on Base USDC. [Docs](https://claytoncyber.com/.well-known/x402.json), `GET https://claytoncyber.com/api/agent/x402`, 0.01 USDC on Base.
 - [Exa](https://exa.ai) - Web search that returns ranked pages, with their text or highlights on request. [Docs](https://exa.ai/docs/integrations/payments/x402/quickstart), `POST https://api.exa.ai/search`, 0.007 USDC on Base.
+- [Mirai Agent Checks](https://api.mymirai.online) - Pay-per-call checks for AI agents: prompt injection, JSON repair, dependency CVEs, phishing URLs, OFAC addresses. [Docs](https://api.mymirai.online/llms.txt), `POST https://api.mymirai.online/v1/text/guard`, 0.0019 USDC on Base.
 - [mpmworld](https://mpmworld.com) - Checks a software package for known malware and vulnerabilities before you install it. [Docs](https://mpmworld.com/docs), `GET https://api.mpmworld.com/v1/check/package`, 0.005 USDC on Base.
 - [Neynar](https://neynar.com) - Farcaster data: users, casts and feeds of the social network. [Docs](https://docs.neynar.com/reference/fetch-bulk-users), `GET https://api.neynar.com/v2/farcaster/user/bulk`, 0.01 pathUSD on Tempo, MPP.
 - [Official Records Hub](https://officialrecordshub.com) - Public records: US vehicle, company and property data, and property reports for UK postcodes. [Docs](https://officialrecordshub.com/llms.txt), `GET https://officialrecordshub.com/us-vin-decode`, 0.01 USDC on Base.
 - [Orizn Visa API](https://visa.orizn.app) - Visa and entry rules for a passport and a destination, with documents, fees and visa-free days. [Docs](https://visa.orizn.app/docs), `GET https://visa.orizn.app/api/x402/visa`, 0.03 USDC on Base.
 - [Orthogonal](https://www.orthogonal.com) - Catalog of third-party data APIs. The call shown is a Google search through Serper. [Docs](https://www.orthogonal.com/docs), `POST https://x402.orthogonal.com/serper/search`, 0.001 USDC on Base.
+- [Pathmint](https://pathmint.edge.report) - Checks an x402 resource URL before an agent pays it and reports whether it is live or a ghost listing. [Docs](https://pathmint.edge.report/llms.txt), `GET https://pathmint.edge.report/v1/ping`, 0.01 USDC on Base.
 - [Perplexity by Locus](https://paywithlocus.com) - Chat answers from Perplexity, one of the third-party APIs that Locus offers per request. [Docs](https://docs.paywithlocus.com/wrapped-apis/pay-without-account), `POST https://perplexity.x402.paywithlocus.com/perplexity/chat`, up to 0.001 USDC on Base.
 - [Pinata IPFS Uploads](https://pinata.cloud) - Uploads a public or private file to IPFS without an account. [Docs](https://402.pinata.cloud), `POST https://402.pinata.cloud/v1/pin/public`, 0.001 USDC on Base.
+- [Porchlight Bots](https://porchlightbots.com) - 212 public-data datasets and verdicts: verify a business or contractor license, pay per confirmed row, receipt with source and date. [Docs](https://porchlightbots.com/x402/pricing), `GET https://porchlightbots.com/x402/verify_contractor_license`, 0.02 USDC on Base.
 - [PostalForm](https://postalform.com) - Prints a document and sends it as a letter by post. [Docs](https://postalform.com/agents), `POST https://postalform.com/api/machine/orders`, 3.4 USDC on Base.
 - [Quicknode RPC](https://www.quicknode.com) - JSON-RPC calls to many blockchains, paid per request or from a credit bundle. [Docs](https://www.quicknode.com/docs/build-with-ai/x402-payments), `POST https://x402.quicknode.com/base-mainnet`, 0.001 USDC on Base.
 - [R7Lab GEO Audit](https://r7ai.xyz/geo) - Audits public URLs for AI search readiness, llms.txt, robots.txt crawler rules, Schema.org JSON-LD, and PQC TLS 1.3. [Docs](https://github.com/R7lab/r7lab-mcp-actors), `POST https://r7ai.xyz/mcp/v1/geo-audit`, 0.01 USDC on Base.
@@ -53,10 +61,13 @@ The last check called each endpoint once without paying. The price is for that c
 - [StableEnrich](https://stableenrich.dev) - Company, people and web data from several providers, such as Exa, Firecrawl and Google Maps. [Docs](https://stableenrich.dev/llms.txt), `POST https://stableenrich.dev/api/exa/search`, 0.01 USDC on Base.
 - [StableTravel](https://stabletravel.dev) - Flight prices, award seats, live flight tracking and airport weather. [Docs](https://stabletravel.dev/llms.txt), `GET https://stabletravel.dev/api/flightaware/airports/KSFO/weather/observations`, 0.004 USDC on Base.
 - [Strale](https://strale.io) - Checks business data, such as IBANs, EU VAT rates and US company records. [Docs](https://strale.io/docs), `GET https://api.strale.io/x402/v2/iban-validate`, 0.054 USDC on Base.
+- [SunlitVerify](https://sunlitverify.com) - Evidence-native fact verification for AI agents: live official-source checks, pay-per-call, no API keys. [Docs](https://sunlitverify.com/llms.txt), `POST https://sunlitverify.com/v1/verify_general_fact`, 0.02 USDC on Base.
 - [Telnyx Text to Speech](https://telnyx.com) - Turns up to 3,000 characters into an MP3, with more than 4,000 voices to choose from. [Docs](https://x402.telnyx.com), `POST https://x402.telnyx.com/v1/audio/speech`, 0.018 USDC on Base.
 - [The Graph](https://thegraph.com) - GraphQL queries to a subgraph through the Graph Foundation gateway. [Docs](https://thegraph.com/docs/en/subgraphs/providers/graph-foundation/x402-payments/), `POST https://gateway.thegraph.com/api/x402/subgraphs/id/5zvR82QoaXYFyDEKLZ9t6v9adgnptxYpKpSbxtgVENFV`, 0.01 USDC on Base.
 - [TheIToons Brand Brief](https://app.theitoons.com/developers/brand-brief) - Brand brief in one call: canonical domain, Google Maps presence, owned vs third-party mentions. [Docs](https://app.theitoons.com/developers/brand-brief.md), `POST https://app.theitoons.com/api/v1/brand-brief`, 0.05 USDC on Base.
+- [UAE FineShield](https://fineshield.bizhacksdaily.com) - UAE e-invoicing readiness report for SMEs: ASP deadline, go-live date and published penalty exposure. [Docs](https://fineshield.bizhacksdaily.com/llms.txt), `POST https://fineshield.bizhacksdaily.com/api/x402/readiness-report`, 0.05 USDC on Base.
 - [Wolfram Alpha by Sponge](https://paysponge.com) - Short answers to maths, science and data questions, served through the Sponge gateway. [Docs](https://products.wolframalpha.com/short-answers-api/documentation), `GET https://wolframalpha.x402.paysponge.com/v1/result`, 0.01 USDC on Base.
+- [XRPC](https://xrpc.sh) - Zero-KYC multi-chain RPC, indexed explorers, and 24-tool MCP server. One payment buys prepaid credits (100k+). [Docs](https://xrpc.sh/skill.md), `POST https://xrpc.sh/pay/x402/verify`, 0.25 USDC on Base.
 - [You.com Search](https://you.com) - Web and news search results with titles, links and snippets. [Docs](https://you.com/docs/administration/machine-payments/x402), `GET https://api.you.com/v1/search`, 0.005 USDC on Base.
 
 ## Facilitators

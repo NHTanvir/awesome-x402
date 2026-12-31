@@ -1,0 +1,6 @@
+name = "x402-help"
+kind = "tool"
+protocol = "x402"
+url = "https://github.com/TheArkofTech/x402-help"
+docs_url = "https://x402.help"
+blurb = "Zero-dependency Node.js CLI and library for auditing x402 v2 PAYMENT-REQUIRED headers, CAIP-2 offers, and SVG badges."

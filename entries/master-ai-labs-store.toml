@@ -1,0 +1,12 @@
+name = "Master AI Labs Store"
+kind = "service"
+protocol = "x402"
+url = "https://masterailabs.com"
+docs_url = "https://masterailabs.com/mcp"
+blurb = "Website, domain, DNS, SSL and e-mail checks, page reading, company records and weather, paid per request."
+endpoint = "https://masterailabs.com/api/x402/tools/website_check"
+method = "GET"
+network = "eip155:8453"
+asset = "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
+price = "0.01 USDC"
+maintainer = false

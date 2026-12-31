@@ -14,7 +14,7 @@ With x402, a program pays for a single API request over HTTP. The server answers
 
 `README.md`, `entries.json` and `docs/` are generated after the merge: do not edit them. No tokens, presales, airdrops or investment offers. Review within 48 hours. No fork? Use the "Add an x402 entry" issue form.
 
-**54 entries**. On 2026-12-28, 26 of 39 paid APIs answered an unpaid call with a valid 402.
+**55 entries**. On 2026-12-28, 26 of 40 paid APIs answered an unpaid call with a valid 402.
 
 ## Contents
 
@@ -41,6 +41,7 @@ The last check called each endpoint once without paying. The price is for that c
 - [BuiltWith](https://builtwith.com) - Lists the technologies that a website uses, one domain per call. [Docs](https://api.builtwith.com/), `GET https://api.builtwith.com/agent/domain`, 0.0495 USDC on Base.
 - [Checksmith SafeCheck](https://safecheck.checksmith.dev) - Deterministic Base transaction pre-flight auditor, Safe CREATE2 parity verifier, and EIP-7702 inspector. [Docs](https://safecheck.checksmith.dev/llms.txt), `POST https://safecheck.checksmith.dev/v1/preflight`, 0.01 USDC on Base.
 - [Checksmith VerifySmith](https://verifysmith.checksmith.dev) - Email deliverability, disposable detection, IANA RDAP age, SPF/DMARC/DKIM audits, and 10-item batch checks. [Docs](https://verifysmith.checksmith.dev/llms.txt), `POST https://verifysmith.checksmith.dev/v1/verify/email`, 0.01 USDC on Base.
+- [CiteCheck x402](https://vps.chuktaiwai.com/citecheck/) - Verify academic citations and DOIs against Crossref and OpenAlex to catch fabricated references. [Docs](https://vps.chuktaiwai.com/citecheck/pricing), `POST https://vps.chuktaiwai.com/x402-cite/api/v1/verify`, 0.05 USDC on Base.
 - [Clayton Cybersecurity](https://claytoncyber.com) - Deterministic security triage, passive OSINT, cryptographic notarization, and compliance APIs for AI agents on Base USDC. [Docs](https://claytoncyber.com/.well-known/x402.json), `GET https://claytoncyber.com/api/agent/x402`, 0.01 USDC on Base.
 - [Exa](https://exa.ai) - Web search that returns ranked pages, with their text or highlights on request. [Docs](https://exa.ai/docs/integrations/payments/x402/quickstart), `POST https://api.exa.ai/search`, 0.007 USDC on Base.
 - [Mirai Agent Checks](https://api.mymirai.online) - Pay-per-call checks for AI agents: prompt injection, JSON repair, dependency CVEs, phishing URLs, OFAC addresses. [Docs](https://api.mymirai.online/llms.txt), `POST https://api.mymirai.online/v1/text/guard`, 0.0019 USDC on Base.

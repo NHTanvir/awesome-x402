@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-28",
-  "count": 54,
+  "count": 55,
   "entries": [
     {
       "slug": "a2a-x402-extension",
@@ -241,6 +241,23 @@
         "eip155:84532"
       ],
       "health": "ok",
+      "checked": "2026-12-28"
+    },
+    {
+      "slug": "citecheck-x402",
+      "name": "CiteCheck x402",
+      "kind": "service",
+      "protocol": "x402",
+      "url": "https://vps.chuktaiwai.com/citecheck/",
+      "docs_url": "https://vps.chuktaiwai.com/citecheck/pricing",
+      "blurb": "Verify academic citations and DOIs against Crossref and OpenAlex to catch fabricated references.",
+      "endpoint": "https://vps.chuktaiwai.com/x402-cite/api/v1/verify",
+      "method": "POST",
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "price": "0.05 USDC",
+      "maintainer": false,
+      "health": "unchecked",
       "checked": "2026-12-28"
     },
     {

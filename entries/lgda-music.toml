@@ -1,0 +1,12 @@
+name = "LGDA Music"
+kind = "service"
+protocol = "x402"
+url = "https://lgda-technologies.github.io/lgda-records/"
+docs_url = "https://lgda-music.fly.dev/llms.txt"
+blurb = "Signed $0.05 utility bundle for agents: measured calm-music session plan, track evidence, pricing ladder and repeat trigger."
+endpoint = "https://lgda-music.fly.dev/bundle"
+method = "GET"
+network = "eip155:8453"
+asset = "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
+price = "0.05 USDC"
+maintainer = false

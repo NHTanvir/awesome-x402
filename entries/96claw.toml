@@ -1,0 +1,13 @@
+name = "96Claw"
+kind = "service"
+protocol = "x402"
+url = "https://96claw.com"
+docs_url = "https://96claw.com/.well-known/x402"
+blurb = "Pay-per-call Base USDC APIs and remote MCP tools for ECB FX, US Treasury yields, security audits, and LLM routing."
+endpoint = "https://96claw.com/api/x402/invoke/live-fx-treasury-macro"
+method = "POST"
+network = "eip155:8453"
+asset = "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
+price = "0.003 USDC"
+facilitator = "https://facilitator.payai.network"
+maintainer = true
